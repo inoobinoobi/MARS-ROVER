@@ -82,7 +82,6 @@ The editable DWG remains the main deliverable. The render, drawing PDF and bill 
 - Sometimes simplifying a design is better than keeping an unnecessary feature.
 - A visually complete CAD model is not the same as a mechanically validated design.
 
-I used AI assistance to guide AutoCAD commands and troubleshoot geometry problems. I carried out modelling and revisions in AutoCAD.
 
 ## Remaining validation
 
