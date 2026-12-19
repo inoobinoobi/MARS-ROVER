@@ -34,8 +34,7 @@ The original elevated camera mast was removed during development. I chose a simp
 
 I built the rover in stages, starting with the main structure and mobility systems. I then added the exploration equipment and exterior details.
 
-The most challenging part was ensuring that components sat in the correct positions. I corrected the robotic arm overlap, revisited cable routing and adjusted the wheel fasteners after finding gaps. I used AI assistance for command guidance and troubleshooting while building and revising the model in AutoCAD.
-
+The most challenging part was ensuring that components sat in the correct positions. I corrected the robotic arm overlap, revisited cable routing and adjusted the wheel fasteners after finding gaps.
 See [JOURNAL.md](JOURNAL.md) for the development process and design decisions.
 
 ## Opening the model
@@ -51,7 +50,3 @@ The native DWG is the editable source. Engineering drawings, renders and the bil
 This is a conceptual CAD prototype. It does not represent a tested or flight-ready rover. Suspension travel, structural strength, motor torque, electrical capacity and thermal performance have not been validated.
 
 Future work could include motion studies, detailed mechanical bearings, structural analysis, realistic electrical connectors and a complete manufacturing drawing set.
-
-## Author
-
-Ishnoor Singh (GitHub: inoobinoobi)
