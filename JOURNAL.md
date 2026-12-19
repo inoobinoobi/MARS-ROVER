@@ -90,4 +90,4 @@ The editable DWG remains the main deliverable. The render, drawing PDF and bill 
 - Test suspension and robotic arm movement.
 - Validate structural, electrical and thermal designs before any physical implementation.
 
-No work durations have been estimated in this journal. Any required time log should use the actual tracked sessions.
+
