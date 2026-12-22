@@ -1,6 +1,9 @@
 # Mars Exploration Rover
 
 A conceptual 3D Mars exploration rover designed in Autodesk AutoCAD. I built this project to learn mechanical CAD, assembly modelling and the design of a planetary exploration vehicle.
+<img width="800" height="600" alt="Mars_Rover_Final-Temp0001" src="https://github.com/user-attachments/assets/92ae995e-ed68-476b-aec8-d164f626cd65" />
+
+
 
 ## Overview
 
