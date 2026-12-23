@@ -1,27 +1,22 @@
 # Mars Exploration Rover
 
-A conceptual 3D Mars exploration rover designed in Autodesk AutoCAD. I built this project to learn mechanical CAD, assembly modelling and the design of a planetary exploration vehicle.
+This is 3d model of mars rover based on some photo i put up in [JOURNAL.md](JOURNAL.md). It is not for simulatiton or anything else but just for fun
 <img width="800" height="600" alt="Mars_Rover_Final-Temp0001" src="https://github.com/user-attachments/assets/92ae995e-ed68-476b-aec8-d164f626cd65" />
 
 
 
 ## Overview
 
-The rover uses a six-wheel rocker-bogie suspension layout. It combines mobility, solar power, communication and scientific exploration systems in one CAD assembly.
+The rover uses a six-wheel bogie suspension layout. It contains all the satilite, battery, and others stuff prensent in a mars orver
 
 ## Design features
+- Contains 6 wheels and made a suspension for it.
+- satelite, antena, and battery , electroics have been given theri places inside the rover
+- cables connecting all the parts to eachother
+- Two solar paneles with power distribution and camble magement
+- robot arm with a scoop
+- external cooloig fins, maintenance panels and handles.
 
-- Six wheels with individual motor housings and hub fasteners.
-- Rocker-bogie suspension with pivot shafts and retaining caps.
-- Two solar panels with power distribution and cable routing.
-- A communication antenna and an onboard electronics compartment.
-- A robotic arm with a wrist actuator and a soil sampling scoop.
-- Scientific instrument housings for atmospheric, radiation and environmental monitoring.
-- Chassis reinforcement, underside skid plates and protective bumpers.
-- External cooling fins, maintenance panels and handles.
-- Front and rear lights, body-mounted hazard cameras and proximity sensor housings.
-
-The original elevated camera mast was removed during development. I chose a simpler exterior with body-mounted cameras.
 
 ## Tools and techniques
 
@@ -35,9 +30,8 @@ The original elevated camera mast was removed during development. I chose a simp
 
 ## Development
 
-I built the rover in stages, starting with the main structure and mobility systems. I then added the exploration equipment and exterior details.
-
-The most challenging part was ensuring that components sat in the correct positions. I corrected the robotic arm overlap, revisited cable routing and adjusted the wheel fasteners after finding gaps.
+I built this in about 5 hours taking breakes in between, started with just a box and the suspension system.
+The most challeneging part was prob the robotic arm cause it kept interfareing with something.
 See [JOURNAL.md](JOURNAL.md) for the development process and design decisions.
 
 ## Opening the model
@@ -47,9 +41,3 @@ See [JOURNAL.md](JOURNAL.md) for the development process and design decisions.
 3. Inspect the assembly from different viewpoints and use its layers to explore individual systems.
 
 The native DWG is the editable source. Engineering drawings, renders and the bill of materials can be included alongside it.
-
-## Limitations and future improvements
-
-This is a conceptual CAD prototype. It does not represent a tested or flight-ready rover. Suspension travel, structural strength, motor torque, electrical capacity and thermal performance have not been validated.
-
-Future work could include motion studies, detailed mechanical bearings, structural analysis, realistic electrical connectors and a complete manufacturing drawing set.
