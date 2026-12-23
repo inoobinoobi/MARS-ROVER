@@ -2,49 +2,49 @@
 
 This journal records the development stages, problems and design decisions behind my AutoCAD rover project. The entries follow the order of the build rather than assigning unrecorded dates or hours.
 
-## Entry 1: Planning the rover
+## Entry 1 (1 am,20/12/26): Planning the rover
 
-I wanted to create a complete Mars rover model instead of a single mechanical part. I planned a six-wheel design with a central chassis, rocker-bogie suspension, solar panels, an antenna and a robotic arm.
+As to learn and get better at cad i wanted to make something crazy like mars rover, so just for example i took insprition from this image.
+<img width="236" height="305" alt="image" src="https://github.com/user-attachments/assets/46549a44-8454-448d-81f7-45ded068c446" />
+I divided the work into smaller parts (Thus the huge amount of layers, which in fact doses make the job a lil easier), like divied body, chasis. Also used mm for the geometry.
 
-I divided the work into smaller systems so I could model and inspect each part individually. I organised components using dedicated layers and used millimetres for the geometry.
+## Entry 2 (around 2 am,20/12/26): Chassis and suspension
 
-## Entry 2: Chassis and suspension
+I made a box and started give it a lil structure by giving it supports and the six suspension system, here mirror3d was used to do the suspansion system on both sides. The main goal was to create an assembly with visible connections between the chassis, suspension and wheels. The bogie was create just for concept , tho the possible next project related to this might be a simulation. 
 
-I worked on the main rover body, its structural supports and the six-wheel suspension layout. I used repeated and mirrored geometry to keep both sides of the vehicle symmetrical.
+## Entry 3(Around 3:30 am was this finished ,20/12/26): Robotic arm 
+AI USED HERE (even tho it sucked balls and i basically had interfarence between some componets till the end, and it didnt help me do stuff i wanted.)
 
-The main goal was to create a believable assembly with visible connections between the chassis, suspension and wheels. The rocker-bogie layout was modelled conceptually rather than simulated as a moving mechanism.
+I put a robotic arm  with multi joints and added mounting plate and hollow soil sampling scoop.
 
-## Entry 3: Power and communication
+Also made the sattlite and the antena for comunication.
 
-I added two solar panels, their mounting structures and the communication antenna. I also included housings for the rover's electrical systems.
+Did interfare and changing stuff for the arm joints like 3 or 4 times, tired to fix the issue by subtracting and it didnt work (ai said 'boom it worked' while it still showed interfarence),
 
-This stage made the rover look more complete. I had to consider how the panels and antenna would fit alongside the other equipment without blocking them.
+In end it explained that it is possible to happen because the fact that my model is a bit realistic and is having a movable joint (which causes this interfarence).
 
-## Entry 4: Robotic arm and sampling system
+<img width="1919" height="1079" alt="Screenshot 2026-12-19 060821" src="https://github.com/user-attachments/assets/678eb0ce-62ed-418a-bbc6-bdc20c9cab92" />
 
-I developed the robotic arm with an upper arm and forearm. During an interference check, I found that these solids overlapped at the elbow.
 
-I used a copy of the upper arm as a cutting solid and applied SUBTRACT to remove the overlap from the forearm. I then repeated the interference test between the two arms. AutoCAD reported no interference.
+## Entry 4 (around 5 am ,20/12/26): Scientific instruments and wiring
 
-I continued with a wrist actuator, mounting plate and hollow soil sampling scoop. The scoop is a simplified rectangular design. The arm's full range of motion remains untested.
+I worked on instrument housings for atmospheric, radiation and environmental monitoring (basssiacly a concept and only for the fact that i tried to make the model a bit realistic). I added a junction box and attacthed external cables connecting the instruments to it.
+The cable geometry used 3D polylines and swept circular profiles.
 
-## Entry 5: Scientific instruments and wiring
+while checking for interfarence, found that the cables that were attached to the solar panel were interfaring, so i just moved them in their x axis a lil. 
 
-I worked on instrument housings for atmospheric, radiation and environmental monitoring. I added a junction box and planned external cables connecting the instruments to it.
+## Entry 5 (around 6 am ,20/12/26): Wheel motors and fasteners
 
-The cable geometry used 3D polylines and swept circular profiles. I also worked on the solar panel cables and their connection to a power distribution box.
+Now to make the wheels i just use 2 cylinders and subtract the smaller one, I put up the end caps and hub caps. For the fasteners used circular array on each wheel.
 
-During an interference check, the solar cables appeared to intersect their mounting pillars. The correction was to shift the cable routes by 30 mm along the X-axis, away from the pillars. The final cable connections still need verification against the saved model.
+Accidently put the fasteners about 150 mm away from the wheels so i had to make them come a lil closer.
 
-## Entry 6: Wheel motors and fasteners
+I didnt know how closer so i just moved till it looked like it had no gap and it also didnt interfare.
 
-I added external motor housings, end caps and central hub caps. I used a circular array for the eight fasteners on each wheel and repeated it across the six wheels.
+<img width="1263" height="873" alt="Screenshot 2026-12-19 042047" src="https://github.com/user-attachments/assets/277f7370-b323-401f-995b-3f9f7bd21aa4" />
 
-I initially moved the fasteners 10 mm outward to avoid interference. However, this created visible gaps between the fasteners and their mounting surfaces.
 
-After inspecting the rover from above, I moved the arrays back towards the wheels. This taught me that an assembly can have no interference and still contain disconnected parts. I need to assess both contact and clearance.
-
-## Entry 7: Structural and thermal details
+## Entry 6(7 am , 20/12/26): Finishing 
 
 I worked on suspension retaining caps, triangular reinforcement plates and protective skid plates beneath the rover.
 
@@ -52,42 +52,15 @@ The angled skid plates produced interference highlights because they met the cha
 
 I also added external radiator bases and cooling fin arrays. These represent conceptual thermal management systems, not a verified cooling design.
 
-## Entry 8: Maintenance and exterior equipment
 
-I developed rear access panels, maintenance handles, hinges and lock housings. I also worked on the front and rear lighting.
 
-These additions made the body feel more like a serviceable machine. I kept the mechanisms simple because the project focuses on CAD assembly design rather than working hardware.
-
-## Entry 9: Revising the camera system
-
-When I inspected the complete model, I found floating camera and navigation components above the rover.
-
-Rather than rebuilding the elevated camera mast, I decided to delete the floating components and remove the mast from the design. I switched to a simpler concept with compact hazard cameras mounted directly on the body.
-
-The subsequent exterior plan included proximity sensor housings and protective bumpers.
 
 ## Entry 10: Final inspection and documentation
+I built the access panels first along with the upkeep handles and hinges. The lock housings came next and lights were added too including the rear ones. This gave the body a feel like a machine you could fix if needed. I kept things simple though since the project was about CAD assembly work and not actual hardware. 
 
-The final stage focused on checking the overall assembly and preparing it for presentation. The inspection process included checking for floating components, confirming symmetry and identifying unintended intersections.
-
-I also planned materials, a realistic render, an engineering drawing with multiple views and a bill of materials.
-
-The editable DWG remains the main deliverable. The render, drawing PDF and bill of materials should be included with the final submission when exported.
-
-## What I learned
-
-- Building a complex CAD model is easier when I divide it into individual subsystems.
-- Mirroring and arrays help maintain consistency across repeated components.
-- Interference checks identify overlapping solids, but they cannot detect floating components.
-- Sometimes simplifying a design is better than keeping an unnecessary feature.
-- A visually complete CAD model is not the same as a mechanically validated design.
+The last step was the review to get it ready. I looked for floating parts and spots where things overlapped by mistake. It seems like everything stayed even overall. The rear access panels got checked again just to confirm. Nothing floated. Nothing overlapped. 
 
 
-## Remaining validation
-
-- Confirm final fastener seating and other component connections.
-- Recheck unintended interference in the complete saved DWG.
-- Test suspension and robotic arm movement.
-- Validate structural, electrical and thermal designs before any physical implementation.
+<img width="671" height="784" alt="Screenshot 2026-12-19 073529" src="https://github.com/user-attachments/assets/29f4f0f7-6bec-4edf-95fb-f560be4faf1a" />
 
 
