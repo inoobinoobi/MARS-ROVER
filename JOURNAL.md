@@ -12,7 +12,7 @@ I divided the work into smaller parts (Thus the huge amount of layers, which in 
 
 I made a box and started give it a lil structure by giving it supports and the six suspension system, here mirror3d was used to do the suspansion system on both sides. The main goal was to create an assembly with visible connections between the chassis, suspension and wheels. The bogie was create just for concept , tho the possible next project related to this might be a simulation. 
 
-## Entry 3(Around 3:30 am was this finished ,20/12/26): Robotic arm 
+## Entry 3(Around 2:45 am was this finished ,20/12/26): Robotic arm 
 AI USED HERE (even tho it sucked balls and i basically had interfarence between some componets till the end, and it didnt help me do stuff i wanted.)
 
 I put a robotic arm  with multi joints and added mounting plate and hollow soil sampling scoop.
