@@ -6,7 +6,8 @@ This journal records the development stages, problems and design decisions behin
 
 As to learn and get better at cad i wanted to make something crazy like mars rover, so just for example i took insprition from this image.
 <img width="236" height="305" alt="image" src="https://github.com/user-attachments/assets/46549a44-8454-448d-81f7-45ded068c446" />
-I divided the work into smaller parts (Thus the huge amount of layers, which in fact doses make the job a lil easier), like divied body, chasis. Also used mm for the geometry.
+
+I divided the work into smaller parts (Thus the huge amount of layers, which in fact does make the job a lil easier), like divied body, chasis. Also used mm for the geometry.
 
 ## Entry 2 (around 2 am,20/12/26): Chassis and suspension
 
